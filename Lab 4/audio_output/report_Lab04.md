@@ -8,7 +8,7 @@ Inventory có 16 unit, hai candidate mỗi unit, mono PCM16 16 kHz. Metadata dur
 
 ## B–C. Concatenation, unit selection, smoothing
 
-raw_concat.wav ghép candidate cố định, không cross-fade; best_concat.wav chọn path tối thiểu theo DP, target cost duration/RMS và join cost phổ/RMS rồi cross-fade 15 ms. Chi tiết path tại outputs/unit_selection_costs.csv. Mean sample jump: 0ms=0.00000, 15ms=0.00000. Mean RMS jump: 0ms=0.00829, 15ms=0.01109. Mean spectral discontinuity: 0ms=1675.95, 15ms=1358.48. Xem figures/concat_boundaries.png và join_spectrograms.png.
+raw_concat.wav ghép candidate cố định, không cross-fade; best_concat.wav chọn path tối thiểu theo DP, target cost duration/RMS và join cost phổ/RMS rồi cross-fade 15 ms. Chi tiết path tại outputs/unit_selection_costs.csv. Mean sample jump: 0ms=0.61065, 15ms=0.06251. Mean RMS jump: 0ms=0.03298, 15ms=0.01994. Mean spectral discontinuity: 0ms=790.51, 15ms=645.20. Xem figures/concat_boundaries.png và join_spectrograms.png.
 
 Cross-fade giảm discontinuity nhưng nếu tăng quá dài sẽ trộn lẫn hai word-unit, làm suy yếu phụ âm ở biên. Bảng 0/5/15/30 ms ở outputs/crossfade_experiment.csv.
 

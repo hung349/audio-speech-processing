@@ -1,4 +1,4 @@
-﻿from pathlib import Path
+from pathlib import Path
 import csv,json,math,pickle,re,time,warnings
 import numpy as np
 import soundfile as sf
@@ -46,7 +46,7 @@ def normalize_text(text):
         else: raise ValueError(f"Token outside narrow TTS lexicon: {tok}")
     return out
 
-def render_track(params, silence_ms=0):
+def render_track(params, silence_ms=0, fade=True):
     # params: frames x [F0,F1,F2,F3,gain], frame rate 100 Hz.
     if len(params)==0: return np.zeros(0)
     n=len(params)*HOP; idx=np.minimum(np.arange(n)//HOP,len(params)-1); p=params[idx]
@@ -57,7 +57,7 @@ def render_track(params, silence_ms=0):
         amp=(np.exp(-.5*((hz-f1)/150)**2)+np.exp(-.5*((hz-f2)/180)**2)+np.exp(-.5*((hz-f3)/220)**2))/h
         y+=amp*np.sin(h*phase+.08*h)
     env=np.ones(n); edge=min(int(.025*FS),n//2)
-    if edge: env[:edge]=np.linspace(0,1,edge); env[-edge:]=np.linspace(1,0,edge)
+    if fade and edge: env[:edge]=np.linspace(0,1,edge); env[-edge:]=np.linspace(1,0,edge)
     y*=gain*env
     peak=np.max(np.abs(y))+1e-9
     y=.85*y/peak
@@ -74,11 +74,11 @@ def make_unit(token,variant,rng):
     durations=np.array([.105,.13,.105])*rng.uniform(.94,1.07)
     params=np.repeat(base,np.maximum(1,(durations*100).astype(int)),axis=0)
     # Add a short class-dependent onset/coda noise to make candidate joins non-identical.
-    y=render_track(params,silence_ms=15)
+    y=render_track(params,silence_ms=0,fade=False)
     return y,params
 
 def ensure_dataset():
-    if len(list(UNITS.glob("*.wav")))>=2*len(LABELS): return
+
     UNITS.mkdir(parents=True,exist_ok=True); rng=np.random.default_rng(4404); rows=[]
     for token in LABELS:
         for variant in (0,1):
