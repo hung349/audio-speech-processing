@@ -1,0 +1,7 @@
+﻿experiment,setting,accuracy
+feature,MFCC-only,1.0
+feature,MFCC+delta,1.0
+feature,MFCC+delta+CMN,1.0
+enrollment,1,1.0
+enrollment,2,1.0
+enrollment,4,1.0
