@@ -1,0 +1,1 @@
+Unit=moi_01, Fs=16000, autocorrelation lag=109 samples, F0≈146.8 Hz

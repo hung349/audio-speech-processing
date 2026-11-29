@@ -1,0 +1,10 @@
+﻿listener_id,sentence_id,method,naturalness_1_5,intelligibility_1_5,continuity_1_5,comments
+,1,unit_selection_xfade,,,,
+,1,HMM_parametric_demo,,,,
+,1,local_neural_demo,,,,
+,2,unit_selection_xfade,,,,
+,2,HMM_parametric_demo,,,,
+,2,local_neural_demo,,,,
+,3,unit_selection_xfade,,,,
+,3,HMM_parametric_demo,,,,
+,3,local_neural_demo,,,,

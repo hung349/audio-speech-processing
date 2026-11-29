@@ -1,0 +1,10 @@
+﻿sentence_id,text,method,tokens,token_coverage,duration_s,latency_s,rtf,output_bytes
+1,Mời khách hàng số 23 đến quầy 5.,unit_selection_xfade,9,1.0,3.13,0.002918299986049533,0.000932364212795378,100204
+1,Mời khách hàng số 23 đến quầy 5.,HMM_parametric_demo,9,1.0,3.3,0.07021769997663796,0.021278090902011503,105644
+1,Mời khách hàng số 23 đến quầy 5.,local_neural_demo,9,1.0,3.12,0.08123950008302927,0.026038301308663227,99884
+2,Mời khách đến quầy 2.,unit_selection_xfade,5,1.0,1.72,0.001681300112977624,0.000977500065684665,55084
+2,Mời khách đến quầy 2.,HMM_parametric_demo,5,1.0,1.86,0.03715260000899434,0.019974516133867925,59564
+2,Mời khách đến quầy 2.,local_neural_demo,5,1.0,1.73,0.0533871001098305,0.03085959543920838,55404
+3,Khách hàng số 105 đến quầy 1.,unit_selection_xfade,9,1.0,3.1,0.002657799981534481,0.0008573548327530584,99244
+3,Khách hàng số 105 đến quầy 1.,HMM_parametric_demo,9,1.0,3.3,0.07999870018102229,0.024242030357885542,105644
+3,Khách hàng số 105 đến quầy 1.,local_neural_demo,9,1.0,3.09,0.09138119989074767,0.029573203848138406,98924

@@ -1,0 +1,2 @@
+Input: Mời khách hàng số 23 đến quầy 5.
+Tokens: moi khach hang so hai ba den quay nam
