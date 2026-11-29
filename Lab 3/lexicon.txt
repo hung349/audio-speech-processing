@@ -1,0 +1,5 @@
+mo MO_1 MO_2
+dong DONG_1 DONG_2
+len LEN_1 LEN_2
+xuong XUONG_1 XUONG_2
+dung DUNG_1 DUNG_2

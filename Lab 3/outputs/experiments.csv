@@ -1,0 +1,6 @@
+﻿experiment,setting,accuracy,train_s
+state_count,3,1.0,6.625648200046271
+state_count,5,1.0,7.895658300025389
+state_count,7,1.0,8.420641100034118
+feature,13 MFCC,1.0,10.65463799983263
+feature,39 MFCC+delta+delta2,1.0,6.587893699994311
